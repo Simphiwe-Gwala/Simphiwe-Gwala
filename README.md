@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Simphiwe Gwala 👋
 
-<!--
-**Simphiwe-Gwala/Simphiwe-Gwala** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Full Stack Developer (Frontend-focused)  
+🚀 Self-taught and continuously improving  
 
-Here are some ideas to get you started:
+I’m a Full-Stack developer based in South Africa.  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Tech Stack & Tools
+**Frontend:**  
+HTML • CSS • JavaScript • React • CSS Animations  
+
+**Backend:**  
+Node.js  
+
+**Tools & Workflow:**  
+Git • GitHub • VS Code • Figma  
+
+---
+
+## 🌐 Connect With Me
+- LinkedIn: 
+- Instagram: 
+
+---
+
+## 🎧 Beyond Code
+- I like listening music  
+- I play videogames 
+- 
